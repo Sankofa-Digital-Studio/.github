@@ -1,74 +1,75 @@
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Sankofa-Digital-Studio/.github/main/profile/sankofa-banner.png"
+    alt="Sankofa Digital banner on dark slate-teal geometric grid reading: Engineering systems. Developing people. Transforming possibilities. Technology with purpose."
+    width="100%"
+  />
+</p>
+
 # Sankofa Digital
 
-Where heritage informs innovation.
+**Engineering systems. Developing people. Transforming possibilities.**
 
-Sankofa Digital is a purpose-driven digital studio and product collective building thoughtful, culturally grounded experiences for brands, communities, and mission-led organizations. We blend strategy, design, and technology to create systems that are not only elegant — but also useful, human, and enduring.
+Sankofa Digital builds practical, accessible, and offline-capable software across **educational technology**, **civic & safety platforms**, **open-source QA tooling**, **digital commerce**, and **reusable UI engineering** — designed around real South African connectivity and operating constraints.
 
-## Our mission
-
-We design digital experiences that honor identity, amplify impact, and create meaningful connections between people, culture, and opportunity. From brand platforms to safety tools and commerce ecosystems, our work is rooted in clarity, trust, and long-term value.
-
-## What we create
-
-- Brand identity systems and digital storytelling
-- Marketing and portfolio websites
-- E-commerce and booking platforms
-- Internal operations and business automation
-- Education and learning experiences
-- Civic, safety, and community-impact solutions
-- Low-data, accessible digital experiences for real-world use
-
-## Design philosophy
-
-At Sankofa Digital, we believe the strongest products are shaped by intention.
-
-- Heritage and identity guide our creative decisions
-- Human-centered design remains at the core of every solution
-- Modern technology should serve dignity, accessibility, and clarity
-- Stories matter, and the user experience should feel meaningful
-- We build for longevity, not just trends
-
-## Featured work
-
-Our current portfolio spans cultural, commercial, educational, and community-driven initiatives across South Africa and beyond.
-
-### Brand and digital presence
-- [sankofa-digital-za](https://github.com/Sankofa-Digital-Studio/sankofa-digital-za) — The public-facing digital identity and brand presence for Sankofa Digital.
-
-### Commerce and business platforms
-- [golden-grace-legacy](https://github.com/Sankofa-Digital-Studio/golden-grace-legacy) — Digital storefront and storytelling platform for a premium honey business.
-- [pwc-ecommerce](https://github.com/Sankofa-Digital-Studio/pwc-ecommerce) — Integrated commerce, booking, inventory, and seller-tracking experience for a wellness brand.
-
-### Operations and internal systems
-- [senatla-ops-internal-automation-solution](https://github.com/Sankofa-Digital-Studio/senatla-ops-internal-automation-solution) — Internal automation platform for workforce operations, approvals, attendance, safety, payroll, and asset tracking.
-
-### Education and learning
-- [Sankofa_Edu_Labs_Nsc_Mathematics](https://github.com/Sankofa-Digital-Studio/Sankofa_Edu_Labs_Nsc_Mathematics) — Mathematics learning experience aligned with national curriculum goals.
-- [Edu_Labs_Computer_Mastery](https://github.com/Sankofa-Digital-Studio/Edu_Labs_Computer_Mastery) — Digital learning platform focused on foundational digital and computational skills.
-
-### Safety and impact-led products
-- [Umkhuseli_The_Protector](https://github.com/Sankofa-Digital-Studio/Umkhuseli_The_Protector) — Discreet, low-data GBV response platform with offline safety tools and evidence support.
-- [Umk_Commercial](https://github.com/Sankofa-Digital-Studio/Umk_Commercial) — Safety-focused commercial product designed for secure, resilient, user-centered emergency workflows.
-- [Umk_Commercial_Lib-](https://github.com/Sankofa-Digital-Studio/Umk_Commercial_Lib-) — Supporting library and shared code foundation for related platform work.
-
-## Core values
-
-- Heritage and identity
-- Intentional design
-- Creative excellence
-- Cultural relevance
-- Meaningful innovation
-- Trust and dignity
-
-## Team
-
-- sankofa_xciv
-- ohhttooee_xciv
-
-## Why Sankofa Digital
-
-Because the most compelling brands and platforms are not just seen — they are felt. We create digital experiences that honor the past, reveal the present, and shape the future with elegance, purpose, and impact.
+> **Understand the problem. Challenge the assumptions. Engineer the solution. Verify the outcome.**
 
 ---
 
-Sankofa Digital — cultivating legacy through modern expression.
+## Featured Public Work
+
+Each repository below is public and explicitly separates **open-source tools**, **deployed formative baselines**, **stakeholder pilots**, and **independent study projects**. Proprietary client systems and internal operations platforms are intentionally omitted from this public showcase.
+
+### Education & Learning Technology
+| Project | Status & Scope | Stack / License | Live / Repo |
+| --- | --- | --- | --- |
+| **Sankofa ComputeLab** | Formative practice PWA for Computer Practice N5 & N6 with timed auto-marked quizzes and selected offline resources. *(Classroom acceptance tracked separately.)* | Vite · React · PWA | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-computelab) |
+| **369 Math Engine** | NSC maths coaching portal connecting student and lecturer workflows (`Diagnose → Step Lab → Roadmap → Feedback`). | HTML · JS · Supabase · Vercel | [Repo](https://github.com/Sankofa-Digital-Studio/3_6_9) · [Live](https://sankofamathedition.vercel.app) |
+| **Sankofa A+ Mastery** | Independent CompTIA A+ V15 study project (Core 1 & Core 2) with workbooks, flashcards, quizzes, mock exams, and zero database required. | HTML · JS · Playwright | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-aplus-mastery) · [Live](https://sankofa-aplus-mastery.vercel.app) |
+
+### Civic, Safety & Accountability
+| Project | Status & Scope | Stack / License | Live / Repo |
+| --- | --- | --- | --- |
+| **Bridge5 Pilot** | Frontend-first stakeholder pilot for an NQF Level 5 systems-support pathway with synthetic evidence handoffs. *(Not an accredited programme or certification service.)* | TypeScript · Pilot | [Repo](https://github.com/Sankofa-Digital-Studio/nqf-system-pilot) · [Live](https://nqf-system-pilot.vercel.app) |
+| **Umk Commercial** | Discreet, low-data Android and PWA safety platform for South Africa with encrypted local records and offline support resources. | TypeScript · Apache-2.0 | [Repo](https://github.com/Sankofa-Digital-Studio/Umk_Commercial) · [Live](https://umk-commercial.vercel.app/) |
+| **Nx Pattern** | Nonpartisan civic accountability pilot presenting dated public municipal snapshots. | HTML · Pilot | [Repo](https://github.com/Sankofa-Digital-Studio/nx-pattern) · [Live](https://nx-pattern.vercel.app) |
+| **Sankofa Water Stakeholder Demo** | Public, **fictional** static presentation demo (no municipal records or live integrations). | HTML · Static Demo | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-water-stakeholder-demo) |
+
+### Engineering, QA & Digital Platforms
+| Project | Status & Scope | Stack / License | Live / Repo |
+| --- | --- | --- | --- |
+| **bEtaMobiX** | Multi-device PWA QA studio: interactive mobile/tablet/desktop viewports, wireless UAT with single-use tester invites, and local Vitest/Cypress/`adb` runners. | JavaScript · **MIT** | [Repo](https://github.com/Sankofa-Digital-Studio/bEtaMobiX) · [Live](https://b-eta-mobi-x.vercel.app/) |
+| **Sankofa Visual Template Library** | Reusable React 19 + Tailwind CSS component patterns, offline-fallback docs, and showcase. *(Repository under Apache-2.0; `@sankofa/ui` workspace package is private.)* | React 19 · Tailwind · Apache-2.0 | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-visual-template-library) · [Live](https://sankofa-visual-template-library.vercel.app) |
+| **Sankofa Digital ZA** | Public-facing brand site and portfolio showcase. | JavaScript · Apache-2.0 | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-digital-za) · [Live](https://sankofa-digital-za.vercel.app) |
+| **Golden Grace Legacy** | Digital storefront and brand storytelling site for a honey business. | JavaScript · **MIT** | [Repo](https://github.com/Sankofa-Digital-Studio/golden-grace-legacy) · [Live](https://golden-grace-honey.vercel.app) |
+
+---
+
+## Engineering Principles
+
+- **Offline-first & low-data:** Design for intermittent connectivity, small Android screens, and browser-local resilience.
+- **Evidence-driven delivery:** Automated testing (Vitest, Cypress, Playwright), clear branch promotion, and honest readiness labels.
+- **Privacy & IP discipline:** Keep confidential client details, private data, and operational access out of public repositories and documentation.
+- **Accessibility & dignity:** Build human-centered interfaces with clear navigation, semantic structure, and plain language.
+
+## Core Stack
+
+`JavaScript` · `TypeScript` · `React` · `Angular` · `Next.js` · `Java` · `Python` · `SQL` · `PostgreSQL` · `Supabase` · `Tailwind CSS` · `PWAs` · `Cypress` · `Playwright` · `Vitest` · `GitHub Actions` · `Vercel`
+
+## Scope & Governance
+
+- **Security:** See [SECURITY.md](https://github.com/Sankofa-Digital-Studio/.github/blob/main/SECURITY.md) before disclosing vulnerabilities.
+- **Contributing:** See [CONTRIBUTING.md](https://github.com/Sankofa-Digital-Studio/.github/blob/main/CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](https://github.com/Sankofa-Digital-Studio/.github/blob/main/CODE_OF_CONDUCT.md).
+- **Support:** See [SUPPORT.md](https://github.com/Sankofa-Digital-Studio/.github/blob/main/SUPPORT.md).
+- **Scope note:** Public projects shown here represent independent engineering, educational, pilot, and open-source work. Inclusion does not imply formal accreditation, third-party endorsement, or production institutional adoption unless explicitly documented in the individual repository.
+
+## Connect
+
+- **GitHub Maintainers:** [@OhhttooeXCIV](https://github.com/OhhttooeXCIV) · [@Sankofa-Digital-XCIV](https://github.com/Sankofa-Digital-XCIV)
+- **LinkedIn:** [Ntula Otto Thoso](https://www.linkedin.com/in/ntula-otto-thoso-sankofadigital-za/)
+- **Email:** [sankofa.digital.studios@gmail.com](mailto:sankofa.digital.studios@gmail.com)
+- **Web:** [sankofa-digital-za.vercel.app](https://sankofa-digital-za.vercel.app)
+
+---
+
+<sub>Sankofa Digital — cultivating legacy through practical engineering. · South Africa</sub>
