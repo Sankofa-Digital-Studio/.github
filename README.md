@@ -24,7 +24,7 @@ Each repository below is public and explicitly separates **open-source tools**, 
 | Project | Status & Scope | Stack / License | Live / Repo |
 | --- | --- | --- | --- |
 | **Sankofa ComputeLab** | Formative practice PWA for Computer Practice N5 & N6 with timed auto-marked quizzes and selected offline resources. *(Classroom acceptance tracked separately.)* | Vite · React · PWA | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-computelab) |
-| **369 Math Engine** | NSC maths coaching portal connecting student and lecturer workflows (`Diagnose → Step Lab → Roadmap → Feedback`). | HTML · JS · Supabase · Vercel | [Repo](https://github.com/Sankofa-Digital-Studio/3_6_9) |
+| **369 Math Engine** | NSC maths coaching portal (`3_6_9`, formerly `Sankofa_Edu_Labs_Nsc_Mathematics`) connecting student and lecturer workflows (`Diagnose → Step Lab → Roadmap → Feedback`). *(Currently undergoing Sankofa NSC Maths pilot rework.)* | HTML · JS · Supabase · Vercel | [Repo](https://github.com/Sankofa-Digital-Studio/3_6_9) |
 | **Sankofa A+ Mastery** | Independent CompTIA A+ V15 study project (Core 1 & Core 2) with workbooks, flashcards, quizzes, mock exams, and zero database required. | HTML · JS · Playwright | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-aplus-mastery) · [Live](https://sankofa-aplus-mastery.vercel.app) |
 
 ### Civic, Safety & Accountability
@@ -41,7 +41,7 @@ Each repository below is public and explicitly separates **open-source tools**, 
 | **bEtaMobiX** | Multi-device PWA QA studio: interactive mobile/tablet/desktop viewports, wireless UAT with single-use tester invites, and local Vitest/Cypress/`adb` runners. | JavaScript · **MIT** | [Repo](https://github.com/Sankofa-Digital-Studio/bEtaMobiX) · [Live](https://b-eta-mobi-x.vercel.app/) |
 | **Sankofa Visual Template Library** | Reusable React 19 + Tailwind CSS component patterns, offline-fallback docs, and showcase. *(Repository under Apache-2.0; `@sankofa/ui` workspace package is private.)* | React 19 · Tailwind · Apache-2.0 | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-visual-template-library) · [Live](https://sankofa-visual-template-library.vercel.app) |
 | **Sankofa Digital ZA** | Public-facing brand site and portfolio showcase. | JavaScript · Apache-2.0 | [Repo](https://github.com/Sankofa-Digital-Studio/sankofa-digital-za) · [Live](https://sankofa-digital-za.vercel.app) |
-| **Golden Grace Legacy** | Digital storefront and brand storytelling site for a honey business. | JavaScript · **MIT** | [Repo](https://github.com/Sankofa-Digital-Studio/golden-grace-legacy) |
+| **Golden Grace Legacy** | Digital storefront and brand storytelling site for a honey business. | JavaScript · **MIT** | [Repo](https://github.com/Sankofa-Digital-Studio/golden-grace-legacy) · [Live](https://goldengracelegacy.co.za) |
 
 ---
 
